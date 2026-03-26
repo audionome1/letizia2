@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Imparo con gli Euro — Intervento di Scialfa Letizia</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,500;0,700;1,300;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream:    #fdf8f2;
+  --white:    #ffffff;
+  --ink:      #1e1c18;
+  --mid:      #5a564e;
+  --muted:    #9a958c;
+  --border:   #ece7de;
+
+  --teal:     #3d8c7a;
+  --teal-l:   #e4f2ee;
+  --amber:    #d4873a;
+  --amber-l:  #fdf0e2;
+  --rose:     #c45c6a;
+  --rose-l:   #fceef0;
+  --indigo:   #5a6fa8;
+  --indigo-l: #edf0fa;
+  --violet:   #7a5faa;
+  --violet-l: #f0ecfa;
+
+  --sh-s: 0 2px 12px rgba(30,28,24,0.07);
+  --sh-m: 0 6px 28px rgba(30,28,24,0.11);
+  --sh-l: 0 16px 48px rgba(30,28,24,0.14);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin:0; padding:0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.75;
+}
+
+/* ── HERO ── */
+.hero {
+  background: var(--teal);
+  position: relative;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+}
+.hero-bg img {
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: center 40%;
+  opacity: 0.25;
+}
+.hero-wave {
+  position: absolute; bottom: -2px; left: 0; right: 0;
+  height: 72px;
+}
+.hero-inner {
+  position: relative; z-index: 2;
+  max-width: 900px; margin: 0 auto;
+  padding: 72px 36px 100px;
+}
+.hero-pill {
+  display: inline-block;
+  background: rgba(255,255,255,0.16);
+  border: 1px solid rgba(255,255,255,0.28);
+  color: rgba(255,255,255,0.88);
+  font-size: 0.70rem; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  padding: 5px 14px; border-radius: 30px;
+  margin-bottom: 22px;
+}
+.hero h1 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  font-weight: 700; line-height: 1.15;
+  color: #fff; margin-bottom: 14px; max-width: 640px;
+}
+.hero h1 em { font-style: italic; color: #a8e0d2; }
+.hero-sub {
+  font-size: 0.94rem; color: rgba(255,255,255,0.76);
+  max-width: 520px; margin-bottom: 28px; line-height: 1.72;
+}
+.hero-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.hero-tag {
+  font-size: 0.72rem; font-weight: 500;
+  background: rgba(255,255,255,0.13);
+  border: 1px solid rgba(255,255,255,0.22);
+  color: rgba(255,255,255,0.84);
+  padding: 4px 12px; border-radius: 30px;
+}
+
+/* ── NAV ── */
+.site-nav {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.site-nav ul {
+  max-width: 900px; margin: 0 auto; padding: 0 20px;
+  display: flex; list-style: none;
+  overflow-x: auto; scrollbar-width: none; gap: 2px;
+}
+.site-nav ul::-webkit-scrollbar { display: none; }
+.site-nav a {
+  display: block; padding: 14px 13px;
+  font-size: 0.74rem; font-weight: 500;
+  letter-spacing: 0.04em; color: var(--muted);
+  text-decoration: none; white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+.site-nav a:hover { color: var(--teal); border-color: var(--teal); }
+
+/* ── PAGE ── */
+.page { max-width: 900px; margin: 0 auto; padding: 0 24px 100px; }
+.section { margin-top: 72px; }
+
+.eyebrow {
+  font-size: 0.68rem; font-weight: 600;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 6px;
+  display: flex; align-items: center; gap: 10px;
+}
+.eyebrow::after {
+  content: ''; flex: 1; height: 1px;
+  background: var(--border); max-width: 60px;
+}
+.section-title {
+  font-family: 'Fraunces', serif;
+  font-size: 1.65rem; font-weight: 500;
+  color: var(--ink); margin-bottom: 28px; line-height: 1.25;
+}
+
+/* ── PHOTO ── */
+.photo-banner {
+  width: 100%; border-radius: 22px; overflow: hidden;
+  margin-bottom: 22px; position: relative;
+  box-shadow: var(--sh-m);
+}
+.photo-banner img { width: 100%; display: block; object-fit: cover; }
+.photo-banner.h180 img { height: 180px; }
+.photo-banner.h220 img { height: 220px; }
+.photo-banner.h260 img { height: 260px; }
+.photo-caption {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(20,18,14,0.62), transparent);
+  padding: 24px 20px 12px;
+  font-size: 0.74rem; font-style: italic;
+  color: rgba(255,255,255,0.84);
+}
+
+.photo-duo {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 14px; margin-bottom: 22px;
+}
+.photo-duo .photo-banner { margin-bottom: 0; }
+
+/* ── PROFILE GRID ── */
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(192px, 1fr));
+  gap: 14px; margin-bottom: 18px;
+}
+.profile-cell {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 18px; padding: 20px 22px; box-shadow: var(--sh-s);
+}
+.pc-label {
+  font-size: 0.65rem; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 6px;
+}
+.pc-value { font-size: 0.88rem; color: var(--ink); font-weight: 500; line-height: 1.5; }
+
+/* ── CARDS ── */
+.card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 22px; padding: 28px 32px;
+  margin-bottom: 16px; box-shadow: var(--sh-s);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.card:hover { box-shadow: var(--sh-m); transform: translateY(-2px); }
+.card-teal   { border-top: 3px solid var(--teal); }
+.card-amber  { border-top: 3px solid var(--amber); }
+.card-rose   { border-top: 3px solid var(--rose); }
+.card-indigo { border-top: 3px solid var(--indigo); }
+.card-violet { border-top: 3px solid var(--violet); }
+
+.card-title {
+  font-family: 'Fraunces', serif;
+  font-size: 1.05rem; font-weight: 500;
+  color: var(--ink); margin-bottom: 14px;
+}
+.card p, .card li { font-size: 0.90rem; color: var(--mid); line-height: 1.72; }
+.card ul { list-style: none; }
+.card ul li { padding-left: 18px; position: relative; margin-bottom: 6px; }
+.card ul li::before {
+  content: ''; position: absolute; left: 0; top: 9px;
+  width: 7px; height: 7px; border-radius: 50%; opacity: 0.55;
+}
+.card-teal   ul li::before { background: var(--teal); }
+.card-amber  ul li::before { background: var(--amber); }
+.card-rose   ul li::before { background: var(--rose); }
+.card-indigo ul li::before { background: var(--indigo); }
+.card-violet ul li::before { background: var(--violet); }
+
+/* ── ALERT BOX (profilo clinico) ── */
+.alert-box {
+  border-radius: 16px; padding: 18px 22px;
+  margin-bottom: 14px; font-size: 0.88rem;
+  color: var(--mid); line-height: 1.7;
+  border: 1px solid;
+}
+.alert-amber { background: var(--amber-l); border-color: #e8cca8; }
+.alert-violet { background: var(--violet-l); border-color: #c8bce8; }
+.alert-title {
+  font-weight: 600; font-size: 0.72rem;
+  letter-spacing: 0.10em; text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.alert-amber .alert-title { color: #8a5010; }
+.alert-violet .alert-title { color: #5a3a88; }
+
+/* ── NUM LIST ── */
+.num-list { list-style: none; counter-reset: nl; }
+.num-list li {
+  counter-increment: nl;
+  display: flex; align-items: flex-start; gap: 14px;
+  padding: 11px 0; border-bottom: 1px dashed var(--border);
+  font-size: 0.90rem; color: var(--mid); line-height: 1.65;
+}
+.num-list li:last-child { border-bottom: none; }
+.num-list li::before {
+  content: counter(nl, decimal-leading-zero);
+  font-family: 'Fraunces', serif;
+  font-size: 0.95rem; font-weight: 500; font-style: italic;
+  color: var(--teal); min-width: 26px; flex-shrink: 0;
+}
+
+/* ── TAGS ── */
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.tag { font-size: 0.73rem; font-weight: 500; padding: 5px 13px; border-radius: 30px; }
+.tag-teal   { background: var(--teal-l);   color: #1d5e4e; }
+.tag-amber  { background: var(--amber-l);  color: #8a5010; }
+.tag-rose   { background: var(--rose-l);   color: #8a2838; }
+.tag-indigo { background: var(--indigo-l); color: #2a3a70; }
+.tag-violet { background: var(--violet-l); color: #5a3a88; }
+
+/* ── CTX TABLE ── */
+.ctx-table { width: 100%; border-collapse: collapse; font-size: 0.89rem; }
+.ctx-table tr { border-bottom: 1px dashed var(--border); }
+.ctx-table tr:last-child { border-bottom: none; }
+.ctx-table td { padding: 12px 0; vertical-align: top; }
+.ctx-table td:first-child {
+  width: 28%; font-size: 0.70rem; font-weight: 600;
+  letter-spacing: 0.10em; text-transform: uppercase;
+  color: var(--muted); padding-right: 16px;
+}
+.ctx-table td:last-child { color: var(--mid); }
+
+/* ── MATERIALS ── */
+.mat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
+  gap: 18px;
+}
+.mat-card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 22px; overflow: hidden;
+  box-shadow: var(--sh-s); display: flex; flex-direction: column;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.mat-card:hover { box-shadow: var(--sh-m); transform: translateY(-3px); }
+.mat-img { width: 100%; height: 130px; object-fit: cover; display: block; }
+.mat-body { padding: 18px 20px; flex: 1; display: flex; flex-direction: column; }
+.mat-type {
+  font-size: 0.65rem; font-weight: 600;
+  letter-spacing: 0.13em; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 6px;
+}
+.mat-name {
+  font-family: 'Fraunces', serif;
+  font-size: 0.97rem; font-weight: 500;
+  color: var(--ink); margin-bottom: 7px; line-height: 1.35;
+}
+.mat-desc { font-size: 0.82rem; color: var(--mid); line-height: 1.6; flex: 1; margin-bottom: 14px; }
+
+/* ── BUTTONS ── */
+.btn {
+  display: inline-block; font-size: 0.77rem; font-weight: 600;
+  text-decoration: none; padding: 8px 16px;
+  border-radius: 30px; border: 1.5px solid transparent;
+  transition: all 0.18s; white-space: nowrap; cursor: pointer;
+}
+.btn-teal   { background: var(--teal-l);   border-color: #b0d8d0; color: #1d5e4e; }
+.btn-teal:hover   { background: #c8eae4; border-color: var(--teal); }
+.btn-amber  { background: var(--amber-l);  border-color: #e8cca8; color: #8a5010; }
+.btn-amber:hover  { background: #fae0c0; border-color: var(--amber); }
+.btn-rose   { background: var(--rose-l);   border-color: #e8b8c0; color: #8a2838; }
+.btn-rose:hover   { background: #f8d4d8; border-color: var(--rose); }
+.btn-indigo { background: var(--indigo-l); border-color: #c0cce8; color: #2a3a70; }
+.btn-indigo:hover { background: #d8e0f4; border-color: var(--indigo); }
+.btn-violet { background: var(--violet-l); border-color: #c8bce8; color: #5a3a88; }
+.btn-violet:hover { background: #e0d8f4; border-color: var(--violet); }
+.btn-ghost  { background: var(--cream);    border-color: var(--border); color: var(--mid); }
+.btn-ghost:hover  { background: var(--border); }
+.btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+
+/* ── ACTIVITY ── */
+.activity {
+  border-radius: 24px; overflow: hidden;
+  margin-bottom: 24px; box-shadow: var(--sh-m);
+  background: var(--white); border: 1px solid var(--border);
+}
+.act-head { display: grid; grid-template-columns: 230px 1fr; }
+.act-img { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 200px; }
+.act-head-text {
+  padding: 28px 30px;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.act-step {
+  font-size: 0.67rem; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px;
+}
+.act-title {
+  font-family: 'Fraunces', serif;
+  font-size: 1.18rem; font-weight: 500;
+  color: var(--ink); line-height: 1.3; margin-bottom: 8px;
+}
+.act-lead { font-size: 0.85rem; color: var(--mid); line-height: 1.6; }
+
+.act-teal   .act-head-text { background: var(--teal-l); }
+.act-amber  .act-head-text { background: var(--amber-l); }
+.act-rose   .act-head-text { background: var(--rose-l); }
+.act-indigo .act-head-text { background: var(--indigo-l); }
+.act-violet .act-head-text { background: var(--violet-l); }
+.act-teal   .act-step { color: var(--teal); }
+.act-amber  .act-step { color: var(--amber); }
+.act-rose   .act-step { color: var(--rose); }
+.act-indigo .act-step { color: var(--indigo); }
+.act-violet .act-step { color: var(--violet); }
+
+.act-body { padding: 26px 30px; }
+.act-sub {
+  font-size: 0.67rem; font-weight: 600;
+  letter-spacing: 0.13em; text-transform: uppercase;
+  color: var(--muted); margin-top: 18px; margin-bottom: 7px;
+}
+.act-sub:first-child { margin-top: 0; }
+.act-body p, .act-body li { font-size: 0.89rem; color: var(--mid); line-height: 1.72; }
+.act-body ul { list-style: none; }
+.act-body ul li { padding-left: 16px; position: relative; margin-bottom: 5px; }
+.act-body ul li::before {
+  content: ''; position: absolute; left: 0; top: 9px;
+  width: 6px; height: 6px; border-radius: 50%; background: var(--border);
+}
+.tool-box {
+  background: var(--cream); border: 1px solid var(--border);
+  border-radius: 14px; padding: 12px 16px; margin-top: 10px;
+  font-size: 0.83rem; color: var(--mid); line-height: 1.6;
+}
+
+/* ── EVAL GRID ── */
+.eval-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 14px; margin-bottom: 20px;
+}
+.eval-cell {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 20px; padding: 20px 18px; text-align: center;
+  box-shadow: var(--sh-s); transition: box-shadow 0.2s, transform 0.2s;
+}
+.eval-cell:hover { box-shadow: var(--sh-m); transform: translateY(-2px); }
+.ev-dot {
+  width: 38px; height: 38px; border-radius: 50%;
+  margin: 0 auto 10px; border: 2.5px solid;
+}
+.dot-teal   { background: var(--teal-l);   border-color: var(--teal); }
+.dot-amber  { background: var(--amber-l);  border-color: var(--amber); }
+.dot-rose   { background: var(--rose-l);   border-color: var(--rose); }
+.dot-indigo { background: var(--indigo-l); border-color: var(--indigo); }
+.ev-label {
+  font-size: 0.67rem; font-weight: 600; letter-spacing: 0.10em;
+  text-transform: uppercase; color: var(--muted); margin-bottom: 5px;
+}
+.ev-val { font-size: 0.83rem; color: var(--mid); line-height: 1.5; }
+
+/* ── RUBRIC ── */
+.rubric-wrap { overflow-x: auto; border-radius: 18px; overflow: hidden; }
+.rubric {
+  width: 100%; border-collapse: collapse;
+  font-size: 0.83rem; min-width: 580px;
+}
+.rubric thead tr { background: var(--ink); }
+.rubric th {
+  padding: 13px 16px; text-align: left;
+  font-size: 0.69rem; font-weight: 600; letter-spacing: 0.09em;
+  text-transform: uppercase; color: rgba(255,255,255,0.72);
+}
+.rubric td {
+  padding: 11px 16px; border-bottom: 1px solid var(--border);
+  color: var(--mid); vertical-align: top; line-height: 1.55;
+}
+.rubric td:first-child {
+  font-weight: 600; color: var(--ink);
+  background: #faf8f4; font-size: 0.83rem;
+}
+.rubric tr:last-child td { border-bottom: none; }
+
+/* ── REFLECTION ── */
+.reflection-wrap {
+  border-radius: 24px; overflow: hidden; box-shadow: var(--sh-l);
+}
+.reflection-cover { position: relative; height: 210px; overflow: hidden; }
+.reflection-cover img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center 35%;
+}
+.reflection-cover-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(61,140,122,0.84), rgba(90,111,168,0.65));
+  display: flex; align-items: center; padding: 0 44px;
+}
+.reflection-quote {
+  font-family: 'Fraunces', serif;
+  font-size: 1.18rem; font-weight: 300; font-style: italic;
+  color: #fff; line-height: 1.55; max-width: 520px;
+}
+.reflection-body { background: var(--white); padding: 38px 42px; }
+.reflection-block {
+  margin-bottom: 28px; padding-bottom: 28px;
+  border-bottom: 1px dashed var(--border);
+}
+.reflection-block:last-child { margin-bottom:0; padding-bottom:0; border-bottom:none; }
+.ref-title {
+  font-family: 'Fraunces', serif;
+  font-size: 1rem; font-weight: 500; font-style: italic;
+  color: var(--teal); margin-bottom: 10px;
+}
+.reflection-body p { font-size: 0.90rem; color: var(--mid); line-height: 1.82; }
+
+/* ── AUTHOR CARD ── */
+.author-card {
+  display: flex; align-items: center; gap: 22px;
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 22px; padding: 24px 30px;
+  margin-top: 30px; box-shadow: var(--sh-s);
+}
+.author-avatar {
+  width: 66px; height: 66px; border-radius: 50%; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--teal), var(--indigo));
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Fraunces', serif; font-size: 1.6rem;
+  font-style: italic; color: #fff; font-weight: 300;
+}
+.author-name {
+  font-family: 'Fraunces', serif;
+  font-size: 1.12rem; font-weight: 500; color: var(--ink); margin-bottom: 3px;
+}
+.author-sub { font-size: 0.80rem; color: var(--muted); line-height: 1.55; }
+
+/* ── WORKSHEET PREVIEW ── */
+.worksheet-frame {
+  border: 2px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--sh-m);
+  background: var(--white);
+  max-width: 420px;
+}
+.worksheet-frame img {
+  width: 100%;
+  display: block;
+  border-bottom: 1px solid var(--border);
+}
+.worksheet-label {
+  padding: 10px 14px;
+  font-size: 0.78rem;
+  font-style: italic;
+  color: var(--muted);
+  line-height: 1.5;
+  background: var(--cream);
+}
+
+/* ── FOOTER ── */
+.site-footer {
+  background: var(--ink); color: rgba(255,255,255,0.42);
+  text-align: center; padding: 32px 24px;
+  font-size: 0.78rem; margin-top: 60px;
+}
+.site-footer strong { color: rgba(255,255,255,0.68); font-weight: 600; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 650px) {
+  .hero-inner { padding: 50px 20px 80px; }
+  .page { padding: 0 16px 60px; }
+  .card { padding: 22px 20px; }
+  .act-head { grid-template-columns: 1fr; }
+  .act-img { height: 170px; width: 100%; }
+  .photo-duo { grid-template-columns: 1fr; }
+  .reflection-body { padding: 26px 22px; }
+  .reflection-cover-overlay { padding: 0 24px; }
+  .author-card { flex-direction: column; text-align: center; }
+  .act-body { padding: 20px 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-bg">
+    <img src="child-using-tablet-stockcake.webp" alt="Bambino che usa il tablet in classe">
+  </div>
+  <svg class="hero-wave" viewBox="0 0 1440 72" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,36 C400,72 1040,0 1440,36 L1440,72 L0,72 Z" fill="#fdf8f2"/>
+  </svg>
+  <div class="hero-inner">
+    <div class="hero-pill">TFA Sostegno X Ciclo — Universita Kore di Enna</div>
+    <h1><em>Imparo con gli Euro</em><br>Riconoscere e usare il denaro</h1>
+    <p class="hero-sub">Percorso didattico inclusivo di matematica per l'alunna M.P. — Classe 2 AFM, Istituto Tecnico Amministrazione Finanza e Marketing.</p>
+    <div class="hero-tags">
+      <span class="hero-tag">Scialfa Letizia</span>
+      <span class="hero-tag">Corsista TFA — A-047 Matematica</span>
+      <span class="hero-tag">Prof. M. Festeggiante</span>
+      <span class="hero-tag">A.A. 2025/2026</span>
+    </div>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav class="site-nav">
+  <ul>
+    <li><a href="#caso">Il caso</a></li>
+    <li><a href="#obiettivi">Obiettivi</a></li>
+    <li><a href="#contesto">Contesto</a></li>
+    <li><a href="#materiali">Materiali</a></li>
+    <li><a href="#attivita">Attivita</a></li>
+    <li><a href="#verifica">Verifica</a></li>
+    <li><a href="#valutazione">Valutazione</a></li>
+    <li><a href="#conclusioni">Riflessione</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+
+  <!-- ── 1. CASO ── -->
+  <section class="section" id="caso">
+    <p class="eyebrow">Fase 1</p>
+    <h2 class="section-title">Descrizione del caso</h2>
+
+    <div class="photo-banner h260">
+      <img src="Inclusive-Learning-Environment-1-1024x640.webp" alt="Classe scolastica inclusiva con insegnante di sostegno">
+      <div class="photo-caption">Classe 2 AFM — Istituto Tecnico Amministrazione Finanza e Marketing</div>
+    </div>
+
+    <div class="profile-grid">
+      <div class="profile-cell">
+        <div class="pc-label">Alunna</div>
+        <div class="pc-value">M.P. — Classe 2 AFM</div>
+      </div>
+      <div class="profile-cell">
+        <div class="pc-label">Istituto</div>
+        <div class="pc-value">Istituto Tecnico — indirizzo Amministrazione, Finanza e Marketing</div>
+      </div>
+      <div class="profile-cell">
+        <div class="pc-label">Diagnosi</div>
+        <div class="pc-value">Disabilita intellettiva medio-grave — ICD-10 codice F71</div>
+      </div>
+      <div class="profile-cell">
+        <div class="pc-label">Composizione classe</div>
+        <div class="pc-value">10 alunni, di cui una con sindrome di Down</div>
+      </div>
+      <div class="profile-cell">
+        <div class="pc-label">Disciplina</div>
+        <div class="pc-value">Matematica</div>
+      </div>
+      <div class="profile-cell">
+        <div class="pc-label">Obiettivo centrale</div>
+        <div class="pc-value">Riconoscere monete e banconote euro e operare con esse (somme e sottrazioni)</div>
+      </div>
+    </div>
+
+    <div class="alert-box alert-amber">
+      <div class="alert-title">Nota sul contesto di classe</div>
+      La classe e composta da soli 10 alunni, un contesto particolarmente favorevole per l'inclusione. La presenza di un'altra alunna con sindrome di Down arricchisce il gruppo sotto il profilo della sensibilita verso la diversita e della cooperazione. Questo rende possibile attivita in piccoli gruppi misti, con reciproco beneficio per tutti gli alunni.
+    </div>
+
+    <div class="alert-box alert-violet">
+      <div class="alert-title">Profilo clinico — F71 Disabilita intellettiva medio-grave</div>
+      Il codice F71 (ICD-10) indica un funzionamento intellettivo significativamente al di sotto della media, con limitazioni nelle abilita adattive. M.P. necessita di compiti strutturati, presentati in modo concreto e visivo, con istruzioni brevi e ripetibili. I tempi di attenzione sono ridotti; il rinforzo positivo immediato e essenziale per mantenere la motivazione.
+    </div>
+
+    <div class="card card-teal">
+      <p class="card-title">Punti di forza di M.P.</p>
+      <ul>
+        <li>Riconosce oggetti e immagini familiari della vita quotidiana</li>
+        <li>Motivazione alta quando il compito e concreto e legato alla realta</li>
+        <li>Buona reattivita al rinforzo positivo verbale e gestuale</li>
+        <li>Capacita relazionale positiva con i compagni e con gli adulti</li>
+        <li>Familiarita con l'uso del tablet per attivita semplici e guidate</li>
+      </ul>
+    </div>
+
+    <div class="card card-amber">
+      <p class="card-title">Difficolta e aree di attenzione</p>
+      <ul>
+        <li>Difficolta nell'astrazione numerica e nel calcolo mentale</li>
+        <li>Comprensione del testo scritto molto limitata — necessita di supporto visivo</li>
+        <li>Tempi di attenzione brevi: massimo 15-20 minuti per attivita continuativa</li>
+        <li>Difficolta di generalizzazione: ha bisogno di ripetizioni in contesti variati</li>
+        <li>Puo manifestare frustrazione se il compito non e immediatamente comprensibile</li>
+      </ul>
+    </div>
+
+    <div class="card card-indigo">
+      <p class="card-title">Bisogni formativi principali</p>
+      <ul>
+        <li>Riconoscere visivamente tutte le monete (da 1 cent a 2 euro) e le banconote (da 5 a 100 euro)</li>
+        <li>Associare ogni moneta o banconota al proprio valore numerico</li>
+        <li>Eseguire semplici somme con il denaro in situazioni di acquisto simulate</li>
+        <li>Calcolare il resto in acquisti entro 10 euro con supporto visivo</li>
+        <li>Sviluppare autonomia nella gestione del denaro nella vita quotidiana</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── 2. OBIETTIVI ── -->
+  <section class="section" id="obiettivi">
+    <p class="eyebrow">Fase 2</p>
+    <h2 class="section-title">Obiettivi e competenze</h2>
+
+    <div class="photo-banner h180">
+      <img src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=1200&q=80" alt="Monete euro colorate sul tavolo">
+      <div class="photo-caption">Riconoscimento delle monete e banconote euro — dal centesimo ai 100 euro</div>
+    </div>
+
+    <div class="card">
+      <p class="card-title">Prerequisiti — cio che M.P. gia sa fare</p>
+      <ol class="num-list">
+        <li>Associare immagini a oggetti reali della vita quotidiana</li>
+        <li>Contare oggetti concreti fino a 20 con supporto visivo</li>
+        <li>Riconoscere i numeri da 1 a 100 nella loro forma scritta</li>
+        <li>Usare il tablet in modo guidato per attivita semplici</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <p class="card-title">Obiettivi di apprendimento — al termine del percorso</p>
+      <ol class="num-list">
+        <li>Riconoscere e nominare tutte le monete euro (1 cent, 2 cent, 5 cent, 10 cent, 20 cent, 50 cent, 1 euro, 2 euro)</li>
+        <li>Riconoscere e nominare le banconote euro (5, 10, 20, 50, 100 euro)</li>
+        <li>Associare ogni moneta o banconota al valore numerico corrispondente</li>
+        <li>Eseguire semplici addizioni con monete in contesti di acquisto simulato</li>
+        <li>Calcolare il resto in situazioni di acquisto entro 10 euro con supporto visivo</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <p class="card-title">Competenza chiave attesa</p>
+      <p style="font-size:0.90rem;color:var(--mid);line-height:1.72;margin-bottom:12px;">
+        Utilizzare la conoscenza delle monete e banconote euro per gestire autonomamente semplici transazioni economiche nella vita quotidiana, con supporto visivo e digitale.
+      </p>
+      <div class="tags">
+        <span class="tag tag-teal">Competenza matematica — numeri e misure</span>
+        <span class="tag tag-amber">Autonomia nella vita quotidiana</span>
+        <span class="tag tag-rose">Competenza digitale</span>
+        <span class="tag tag-violet">Inclusione e partecipazione sociale</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 3. CONTESTO ── -->
+  <section class="section" id="contesto">
+    <p class="eyebrow">Fase 3</p>
+    <h2 class="section-title">Contesto didattico e organizzativo</h2>
+
+    <div class="photo-duo">
+      <div class="photo-banner h220">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80" alt="Studente con tablet a scuola">
+        <div class="photo-caption">Laboratorio TIC — attivita digitali inclusive</div>
+      </div>
+      <div class="photo-banner h220">
+        <img src="Inclusive-Learning-Environment-1-1024x640.webp" alt="Docente di sostegno con alunni in piccolo gruppo">
+        <div class="photo-caption">Piccoli gruppi cooperativi — 10 alunni in classe</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <table class="ctx-table">
+        <tr><td>Disciplina</td><td>Matematica (percorso PEI semplificato)</td></tr>
+        <tr><td>Classe e indirizzo</td><td>2 AFM — Istituto Tecnico Amministrazione, Finanza e Marketing</td></tr>
+        <tr><td>Connessioni disciplinari</td><td>Economia aziendale (concetto di prezzo e transazione) — TIC (strumenti digitali)</td></tr>
+        <tr><td>Durata</td><td>5 incontri da 50 minuti — totale 4 ore e 10 minuti</td></tr>
+        <tr><td>Spazi</td><td>Laboratorio TIC (incontri 1-4) — Simulazione in aula con "negozio" reale (incontro 5)</td></tr>
+        <tr><td>Metodologie</td><td>Scaffolding — Modeling — Learning by doing — Rinforzo positivo immediato — Tutoring tra pari</td></tr>
+        <tr><td>Strumenti digitali</td><td>Tablet — Wordwall — Learning Apps — Google Forms — YouTube (video animati)</td></tr>
+        <tr><td>Strumenti concreti</td><td>Monete e banconote didattiche plastificate — Schede plastificate con immagini — Cartelloni colorati</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- ── 4. MATERIALI ── -->
+  <section class="section" id="materiali">
+    <p class="eyebrow">Fase 4</p>
+    <h2 class="section-title">Materiali per l'alunna</h2>
+
+    <div class="mat-grid">
+
+      <div class="mat-card">
+        <img class="mat-img" src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=600&q=80" alt="Video animato educativo">
+        <div class="mat-body">
+          <div class="mat-type">Video animato</div>
+          <div class="mat-name">Conosco le monete e le banconote euro</div>
+          <div class="mat-desc">Video animato con voce chiara che mostra una ad una le monete e banconote, con il valore pronunciato ad alta voce. Durata 4-5 minuti, ripetibile.</div>
+          <a href="https://www.youtube.com/results?search_query=monete+banconote+euro+bambini+animazione" target="_blank" class="btn btn-indigo">Cerca su YouTube</a>
+        </div>
+      </div>
+
+      <div class="mat-card">
+        <img class="mat-img" src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=600&q=80" alt="Monete euro colorate">
+        <div class="mat-body">
+          <div class="mat-type">Gioco di abbinamento</div>
+          <div class="mat-name">Wordwall — Abbina la moneta al valore</div>
+          <div class="mat-desc">Gioco di trascinamento: l'alunna abbina l'immagine della moneta o banconota al numero corrispondente. Feedback sonoro immediato.</div>
+          <div class="btn-row">
+            <a href="https://wordwall.net/it/search#themeId=0&query=monete+euro+valore" target="_blank" class="btn btn-amber">Cerca su Wordwall</a>
+            <a href="https://wordwall.net/account/create" target="_blank" class="btn btn-ghost">Crea la tua</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mat-card">
+        <img class="mat-img" src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600&q=80" alt="Scontrino e operazioni di cassa">
+        <div class="mat-body">
+          <div class="mat-type">Gioco interattivo</div>
+          <div class="mat-name">Learning Apps — Il cassiere</div>
+          <div class="mat-desc">Simulazione di cassa: l'alunna vede il prezzo di un prodotto e deve selezionare le monete giuste per pagare. Tre livelli di difficolta.</div>
+          <div class="btn-row">
+            <a href="https://learningapps.org/search.php?q=euro+monete+spesa" target="_blank" class="btn btn-teal">Apri Learning Apps</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mat-card">
+        <img class="mat-img" src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=600&q=80" alt="Risparmio e portafoglio">
+        <div class="mat-body">
+          <div class="mat-type">Quiz interattivo</div>
+          <div class="mat-name">Google Forms — Quanto costa? Quanto resto?</div>
+          <div class="mat-desc">Quiz con 8 domande illustrate: riconosci la moneta, calcola il totale, trova il resto. Risposta multipla con immagini grandi.</div>
+          <a href="https://forms.google.com/create" target="_blank" class="btn btn-rose">Crea il quiz</a>
+        </div>
+      </div>
+
+      <div class="mat-card">
+        <img class="mat-img" src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&q=80" alt="Supermercato colorato">
+        <div class="mat-body">
+          <div class="mat-type">Simulazione digitale</div>
+          <div class="mat-name">Negozio virtuale — Wordwall Whack-a-mole</div>
+          <div class="mat-desc">L'alunna "acquista" prodotti in un negozio virtuale, selezionando le monete giuste tra quelle mostrate. Formato gioco rapido.</div>
+          <div class="btn-row">
+            <a href="https://wordwall.net/it/search#themeId=0&query=spesa+resto+euro+negozio" target="_blank" class="btn btn-violet">Cerca su Wordwall</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mat-card">
+        <img class="mat-img" src="10699_1.png" alt="Scheda operativa matematica euro - supermarket shopping" style="object-position: top;">
+        <div class="mat-body">
+          <div class="mat-type">Scheda plastificata</div>
+          <div class="mat-name">Tavola di riferimento monete e banconote</div>
+          <div class="mat-desc">Scheda A4 plastificata a colori con tutte le monete e banconote euro, con il valore scritto grande sotto ciascuna. Strumento di supporto costante.</div>
+          <a href="https://www.canva.com/search/templates?q=monete+euro+poster+bambini" target="_blank" class="btn btn-ghost">Modello Canva</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── 5. ATTIVITA ── -->
+  <section class="section" id="attivita">
+    <p class="eyebrow">Fase 5</p>
+    <h2 class="section-title">Attivita operative — Learning by doing</h2>
+
+    <!-- ATTIVITA 1 -->
+    <div class="activity act-teal">
+      <div class="act-head">
+        <img class="act-img" src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=500&q=80" alt="Monete euro sul tavolo">
+        <div class="act-head-text">
+          <p class="act-step">Attivita 1 — Incontro 1</p>
+          <p class="act-title">Conosco le monete: guardo, tocco e nomino</p>
+          <p class="act-lead">Dal centesimo ai 2 euro — riconoscimento visivo e manipolativo</p>
+        </div>
+      </div>
+      <div class="act-body">
+        <p class="act-sub">Scopo</p>
+        <p>Costruire la conoscenza visiva e tattile di tutte le monete euro attraverso la manipolazione concreta prima e il gioco digitale poi. La sequenza concreta-digitale e fondamentale per M.P.</p>
+        <p class="act-sub">Istruzioni per l'alunna</p>
+        <ul>
+          <li>1. Guarda il video animato: senti e ripeti il nome di ogni moneta</li>
+          <li>2. Prendi le monete didattiche sul banco: trova quella uguale a quella sul video</li>
+          <li>3. Apri Wordwall sul tablet: trascina ogni immagine al numero giusto</li>
+          <li>4. Usa la tavola plastificata ogni volta che non ricordi il valore</li>
+          <li>5. Se prendi 4 risposte giuste di fila: piccola pausa e rinforzo positivo</li>
+        </ul>
+        <div class="tool-box">Il video viene messo in pausa dopo ogni moneta per dare il tempo di cercare quella corrispondente tra le monete didattiche. La docente modella la prima risposta.</div>
+        <div class="btn-row">
+          <a href="https://www.youtube.com/results?search_query=monete+euro+bambini+animazione+imparare" target="_blank" class="btn btn-teal">Video YouTube — Monete euro</a>
+          <a href="https://wordwall.net/it/search#themeId=0&query=monete+euro+valore" target="_blank" class="btn btn-ghost">Gioco Wordwall</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ATTIVITA 2 -->
+    <div class="activity act-amber">
+      <div class="act-head">
+        <img class="act-img" src="https://images.unsplash.com/photo-1609667083964-f3dbecb7e7a5?w=500&q=80" alt="Banconote euro">
+        <div class="act-head-text">
+          <p class="act-step">Attivita 2 — Incontro 2</p>
+          <p class="act-title">Conosco le banconote: da 5 a 100 euro</p>
+          <p class="act-lead">Riconoscimento visivo delle banconote — colori, numeri, dimensioni</p>
+        </div>
+      </div>
+      <div class="act-body">
+        <p class="act-sub">Scopo</p>
+        <p>Estendere il riconoscimento alle banconote euro, usando il codice colore come strategia mnemonica principale. Ogni banconota ha un colore diverso: grigio (5), blu (10), arancio (20), rosso (50), giallo (100).</p>
+        <p class="act-sub">Istruzioni per l'alunna</p>
+        <ul>
+          <li>1. Guarda la banconota che mostra la docente: di che colore e? Che numero vedi?</li>
+          <li>2. Trova la banconota uguale tra quelle plastificate sul banco</li>
+          <li>3. Ripeti: "Questa e la banconota da [numero] euro, e [colore]"</li>
+          <li>4. Apri il gioco Wordwall: abbina banconota al colore e al numero</li>
+          <li>5. Costruisci insieme il cartellone "Le mie banconote" da esporre in aula</li>
+        </ul>
+        <div class="tool-box">Il colore e usato come ancora mnemonica: "il 50 e rosso come il semaforo che dice STOP — cinquanta euro e tanto denaro!" Usare associazioni concrete e personali migliora la ritenzione per M.P.</div>
+        <div class="btn-row">
+          <a href="https://wordwall.net/it/search#themeId=0&query=banconote+euro+colori+valore" target="_blank" class="btn btn-amber">Cerca su Wordwall</a>
+          <a href="https://learningapps.org/search.php?q=banconote+euro" target="_blank" class="btn btn-ghost">Learning Apps</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ATTIVITA 3 -->
+    <div class="activity act-rose">
+      <div class="act-head">
+        <img class="act-img" src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=500&q=80" alt="Scaffali colorati del supermercato">
+        <div class="act-head-text">
+          <p class="act-step">Attivita 3 — Incontro 3</p>
+          <p class="act-title">Quanto pago? Sommo gli euro al negozio</p>
+          <p class="act-lead">Addizione con monete e banconote in contesti di acquisto reali</p>
+        </div>
+      </div>
+      <div class="act-body">
+        <p class="act-sub">Scopo</p>
+        <p>Applicare la conoscenza delle monete a situazioni di acquisto simulate, eseguendo semplici addizioni con supporto visivo e manipolativo. I prezzi sono scelti dalla realta (merendina, succo, penna, quaderno).</p>
+        <p class="act-sub">Istruzioni per l'alunna</p>
+        <ul>
+          <li>1. Guarda l'immagine del prodotto sul tablet: quanto costa?</li>
+          <li>2. Cerca le monete giuste sul banco e disponile in fila davanti a te</li>
+          <li>3. Conta ad alta voce mentre aggiungi ogni moneta: "50 cent... piu 20 cent... fa 70 cent"</li>
+          <li>4. Ora fai lo stesso sul gioco digitale (Learning Apps — Il cassiere)</li>
+          <li>5. Se sbaglie: riprova con le monete fisiche, poi riprova sul tablet</li>
+        </ul>
+        <div class="tool-box">Prezzi usati nella simulazione: merendina 0,80 euro — succo di frutta 1,20 euro — penna 0,50 euro — quaderno 2,50 euro. Valori scelti perche realistici e facilmente rappresentabili con poche monete.</div>
+
+        <div class="worksheet-preview">
+          <p class="act-sub" style="margin-top:18px;">Esempio di scheda operativa utilizzata</p>
+          <div class="worksheet-frame">
+            <img src="10699_1.png" alt="Scheda operativa matematica euro — supermarket shopping">
+            <div class="worksheet-label">Scheda "Supermarket Shopping (EUR)" — adattata per M.P. con prezzi semplificati e spazi di risposta ampliati</div>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <a href="https://learningapps.org/search.php?q=euro+monete+spesa+cassiere" target="_blank" class="btn btn-rose">Learning Apps — Il cassiere</a>
+          <a href="https://wordwall.net/it/search#themeId=0&query=sommare+monete+euro+spesa" target="_blank" class="btn btn-ghost">Wordwall — Somme euro</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ATTIVITA 4 -->
+    <div class="activity act-indigo">
+      <div class="act-head">
+        <img class="act-img" src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=500&q=80" alt="Portafoglio e risparmio">
+        <div class="act-head-text">
+          <p class="act-step">Attivita 4 — Incontro 4</p>
+          <p class="act-title">Quanto mi ridanno? Calcolo il resto</p>
+          <p class="act-lead">Sottrazione semplice: da banconota a resto — entro i 10 euro</p>
+        </div>
+      </div>
+      <div class="act-body">
+        <p class="act-sub">Scopo</p>
+        <p>Introdurre il concetto di resto come "differenza tra cio che pago e cio che costa il prodotto". L'attivita parte dalla scena concreta (tengo una banconota da 5 euro, il prodotto costa 3 euro: quanti euro mi restituiscono?) e procede verso l'esercizio digitale.</p>
+        <p class="act-sub">Istruzioni per l'alunna</p>
+        <ul>
+          <li>1. La docente mette sul banco una banconota da 5 euro e un prodotto da 3 euro</li>
+          <li>2. "Io do 5 euro, il prodotto costa 3 euro: quante monete mi restituiscono?"</li>
+          <li>3. Usa le monete fisiche per trovare la risposta disponendole sul tavolo</li>
+          <li>4. Apri il quiz Google Forms: 8 domande illustrate sul resto entro 10 euro</li>
+          <li>5. Per ogni risposta giusta: asterisco colorato sul cartellone dei progressi</li>
+        </ul>
+        <div class="tool-box">La strategia "complemento a" e semplificata: si parte da cio che si e pagato e si aggiunge fino ad arrivare alla banconota data. Es.: "ho pagato 3, ho dato 5 — aggiungo 1, 2: il resto e 2 euro". Manipolazione fisica prima del digitale.</div>
+        <div class="btn-row">
+          <a href="https://forms.google.com/create" target="_blank" class="btn btn-indigo">Crea quiz su Google Forms</a>
+          <a href="https://wordwall.net/it/search#themeId=0&query=calcolo+del+resto+euro+monete" target="_blank" class="btn btn-ghost">Wordwall — Calcola il resto</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ATTIVITA 5 -->
+    <div class="activity act-violet">
+      <div class="act-head">
+        <img class="act-img" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&q=80" alt="Bambina che fa la spesa al negozio">
+        <div class="act-head-text">
+          <p class="act-step">Attivita 5 — Incontro 5</p>
+          <p class="act-title">Il negozio della classe — simulazione reale</p>
+          <p class="act-lead">Acquisto simulato con monete vere in aula — metto tutto insieme</p>
+        </div>
+      </div>
+      <div class="act-body">
+        <p class="act-sub">Scopo</p>
+        <p>Generalizzare le competenze acquisite in un contesto il piu possibile vicino alla realta. I compagni allestiscono un piccolo negozio in aula con prodotti reali a prezzi semplici. M.P. e la cliente; un compagno fa il cassiere. L'attivita e significativa per tutti gli alunni della classe.</p>
+        <p class="act-sub">Istruzioni per l'alunna</p>
+        <ul>
+          <li>1. Guarda i prodotti sul banco: scegli quello che vuoi "comprare"</li>
+          <li>2. Leggi il cartellino del prezzo (con il supporto della tavola plastificata se necessario)</li>
+          <li>3. Prendi dal portafoglio didattico le monete o la banconota giusta</li>
+          <li>4. Dai il denaro al cassiere e aspetta il resto</li>
+          <li>5. Controlla che il resto sia corretto usando le monete fisiche</li>
+        </ul>
+        <div class="tool-box">L'attivita coinvolge l'intera classe in ruoli diversi: cassieri, addetti all'inventario, clienti. Questo favorisce l'inclusione di M.P. in un compito autentico e valorizzante, evitando la percezione di essere "la sola con il compito diverso".</div>
+        <div class="btn-row">
+          <a href="https://www.canva.com/search/templates?q=cartellino+prezzo+negozio+gioco" target="_blank" class="btn btn-violet">Cartellini prezzi — Canva</a>
+          <a href="https://learningapps.org/search.php?q=negozio+euro+spesa+simulazione" target="_blank" class="btn btn-ghost">Learning Apps di rinforzo</a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ── 6. VERIFICA ── -->
+  <section class="section" id="verifica">
+    <p class="eyebrow">Fase 6</p>
+    <h2 class="section-title">Verifica e recupero</h2>
+
+    <div class="photo-banner h220">
+      <img src="child-using-tablet-stockcake.webp" alt="Alunna che usa il tablet per un quiz digitale">
+      <div class="photo-caption">Verifica tramite quiz digitale illustrato — Google Forms con immagini</div>
+    </div>
+
+    <div class="card card-teal">
+      <p class="card-title">Attivita di verifica finale — Quiz illustrato Google Forms</p>
+      <p>Al termine del percorso (incontro 5), M.P. completa un quiz di 10 domande con immagini grandi e testo minimo. Il quiz e somministrato con la docente presente ma senza aiuto attivo.</p>
+      <ul style="margin-top:12px;">
+        <li>3 domande di riconoscimento monete (abbina immagine al valore)</li>
+        <li>3 domande di riconoscimento banconote (abbina immagine al valore)</li>
+        <li>2 domande di addizione: "ho queste monete — quanto ho in tutto?"</li>
+        <li>2 domande di resto: "ho pagato con questa banconota, il prodotto costa X — quanto resto ricevo?"</li>
+      </ul>
+      <p style="margin-top:13px;font-size:0.84rem;color:var(--muted);line-height:1.6;">Criterio di superamento: 7 risposte corrette su 10. Per le domande sul resto e accettato anche l'uso della tavola plastificata come strumento compensativo.</p>
+      <div class="btn-row">
+        <a href="https://forms.google.com/create" target="_blank" class="btn btn-teal">Crea il quiz su Google Forms</a>
+      </div>
+    </div>
+
+    <div class="card card-amber">
+      <p class="card-title">Attivita di recupero differenziate</p>
+      <ul>
+        <li>Riconoscimento monete: ripasso con video animato + abbinamento fisico 1:1 con la docente</li>
+        <li>Addizioni: versione con solo monete da 1 euro, 50 cent e 20 cent (riduzione complessita)</li>
+        <li>Resto: eliminare temporaneamente le banconote, usare solo monete entro 5 euro</li>
+        <li>Verifica alternativa: test orale con monete fisiche invece del quiz digitale</li>
+        <li>Tempo aggiuntivo: possibilita di distribuire il quiz in due sessioni brevi da 15 minuti</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── 7. VALUTAZIONE ── -->
+  <section class="section" id="valutazione">
+    <p class="eyebrow">Fase 7</p>
+    <h2 class="section-title">Criteri di valutazione</h2>
+
+    <div class="eval-grid">
+      <div class="eval-cell">
+        <div class="ev-dot dot-teal"></div>
+        <div class="ev-label">Partecipazione</div>
+        <div class="ev-val">Coinvolgimento e motivazione durante le attivita</div>
+      </div>
+      <div class="eval-cell">
+        <div class="ev-dot dot-amber"></div>
+        <div class="ev-label">Riconoscimento</div>
+        <div class="ev-val">Identificazione corretta di monete e banconote</div>
+      </div>
+      <div class="eval-cell">
+        <div class="ev-dot dot-rose"></div>
+        <div class="ev-label">Calcolo</div>
+        <div class="ev-val">Esecuzione di somme e sottrazioni con euro</div>
+      </div>
+      <div class="eval-cell">
+        <div class="ev-dot dot-indigo"></div>
+        <div class="ev-label">Autonomia</div>
+        <div class="ev-val">Indipendenza nella simulazione di acquisto</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="card-title">Rubrica di valutazione</p>
+      <div class="rubric-wrap">
+        <table class="rubric">
+          <thead>
+            <tr>
+              <th>Indicatore</th>
+              <th>Con guida continua</th>
+              <th>Con guida occasionale</th>
+              <th>In autonomia</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Riconosce le monete</td>
+              <td>Solo con la tavola plastificata davanti e indicazione diretta</td>
+              <td>Con la tavola come riferimento autonomo</td>
+              <td>Senza alcun supporto, su tutte le monete</td>
+            </tr>
+            <tr>
+              <td>Riconosce le banconote</td>
+              <td>Solo le banconote da 5 e 10 euro con indicazione</td>
+              <td>Tutte le banconote con tavola di riferimento</td>
+              <td>Tutte le banconote senza supporto</td>
+            </tr>
+            <tr>
+              <td>Somma con monete</td>
+              <td>Solo con disposizione fisica e conteggio guidato</td>
+              <td>Con disposizione fisica autonoma e conteggio</td>
+              <td>Sul gioco digitale senza manipolazione fisica</td>
+            </tr>
+            <tr>
+              <td>Calcola il resto</td>
+              <td>Solo con simulazione fisica e supporto verbale</td>
+              <td>Con la simulazione fisica in autonomia</td>
+              <td>Sul quiz digitale con risultato corretto</td>
+            </tr>
+            <tr>
+              <td>Simulazione acquisto</td>
+              <td>Completa la transazione con guida passo passo</td>
+              <td>Completa con prompting verbale minimo</td>
+              <td>Acquisto autonomo, calcola il resto da sola</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 8. CONCLUSIONI ── -->
+  <section class="section" id="conclusioni">
+    <p class="eyebrow">Fase 8</p>
+    <h2 class="section-title">Conclusioni e riflessione della corsista</h2>
+
+    <div class="reflection-wrap">
+      <div class="reflection-cover">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&q=80" alt="Studenti che collaborano in aula">
+        <div class="reflection-cover-overlay">
+          <p class="reflection-quote">"Il sapere e come un seme, gli alunni il terreno fertile. Il compito della docente e creare le condizioni perche ogni seme possa germogliare."</p>
+        </div>
+      </div>
+      <div class="reflection-body">
+
+        <div class="reflection-block">
+          <p class="ref-title">Perche il denaro come competenza chiave per M.P.</p>
+          <p>La scelta di lavorare sul riconoscimento e sull'uso degli euro nasce da una considerazione semplice ma fondamentale: gestire il denaro e una delle competenze di vita autonoma piu importanti per una persona con disabilita intellettiva. Poter fare la spesa, pagare un autobus, verificare il resto sono atti quotidiani che M.P. potra svolgere anche fuori dalla scuola, con o senza un accompagnatore. Il percorso non mira alla perfezione matematica, ma all'autonomia funzionale: questa e l'idea di inclusione che orienta ogni mia scelta didattica, maturata in venti anni di insegnamento.</p>
+        </div>
+
+        <div class="reflection-block">
+          <p class="ref-title">Come le tecnologie digitali potenziano l'inclusione</p>
+          <p>Gli strumenti scelti — Wordwall, Learning Apps, Google Forms, video animati — sono stati selezionati perche offrono feedback immediato, immagini grandi e colorate, e la possibilita di ripetere l'esercizio infinite volte senza giudizio. Per M.P., che ha tempi di attenzione brevi e si scoraggia facilmente di fronte all'errore, il formato digitale e spesso piu accessibile di quello cartaceo. Come ho avuto modo di scoprire nel percorso formativo con il professor Festeggiante, le app interattive trasformano l'apprendimento in un'esperienza coinvolgente: la tecnologia abbassa le barriere senza abbassare le aspettative.</p>
+        </div>
+
+        <div class="reflection-block">
+          <p class="ref-title">Il valore della classe piccola e dell'inclusione tra pari</p>
+          <p>La composizione della classe — 10 alunni, con un'altra alunna con sindrome di Down — rappresenta una risorsa straordinaria. Il negozio simulato dell'incontro 5 e un esempio di come un compito pensato per M.P. diventi un'opportunita per tutta la classe: ogni alunno impara a gestire situazioni reali, a cooperare, a valorizzare le diversita. La classe e davvero "una grande orchestra: ogni alunno ha la sua nota unica e insieme creiamo una sinfonia meravigliosa".</p>
+        </div>
+
+        <div class="reflection-block">
+          <p class="ref-title">Limiti e prospettive future</p>
+          <p>Il principale limite e la connettivita non sempre garantita in laboratorio. Una versione del percorso con materiali scaricabili offline (app senza internet, PDF interattivi) sarebbe da sviluppare. In prospettiva, il percorso potrebbe essere esteso ad altri contesti di vita reale: i trasporti pubblici, il bar scolastico, la mensa. Ogni nuovo contesto rafforza la generalizzazione, che e la sfida piu grande — e piu bella — del lavoro con M.P.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="author-card">
+      <div class="author-avatar">L</div>
+      <div>
+        <div class="author-name">Scialfa Letizia</div>
+        <div class="author-sub">
+          Laureata in Giurisprudenza — Insegnante con 20 anni di esperienza (15 posto comune + 5 sostegno)<br>
+          Di ruolo a Venezia — Assegnazione a Regalbuto (EN)<br>
+          Corsista TFA Sostegno X Ciclo — Universita Kore di Enna — A.A. 2025/2026
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+</div>
+
+<footer class="site-footer">
+  <p>Sito di gruppo TFA Sostegno X Ciclo — Universita Kore di Enna — A.A. 2025/2026</p>
+  <p style="margin-top:6px;">Pagina realizzata da <strong>Scialfa Letizia</strong> — Prof. M. Festeggiante</p>
+</footer>
+
+</body>
+</html>
